@@ -38,6 +38,8 @@ A fourth category includes <a href="{{ site.baseurl}}/pubs/#line4"><b>popular pr
 </a>
 <p style="font-size: 0.8em; margin-top: -16px;">☝️ Representative publication</p>
 
+**Miller, D. I.**, Tanenbaum, C., & Burr, L. (under review). Girls' gender stereotypes about STEM abilities correlate more strongly with motivation than performance: A meta-analysis.
+
 <a href="https://www.pnas.org/doi/pdf/10.1073/pnas.2510180122" target="_blank">[PDF]</a> Nater, C., **Miller, D. I.**, Eagly, A. H., & Sczesny, S. (2026). Gender stereotypes across nations reflect the social roles of women and men: Evidence from public opinion polls from 1995 and 2023. _Proceedings of the National Academy of Sciences_, _123_(2), e2510180122. [[R code/data](https://osf.io/e5vxa/) and [preregistration](https://osf.io/8q4gb)]
 
 <a href="https://www.researchgate.net/profile/Christa-Nater/publication/402812250_Misogynous_messages_in_the_media_increase_hostility_to_women_Evidence_from_a_meta-analysis_of_257_experimental_and_nonexperimental_studies/links/69c3c6759f53d47411c027e4/Misogynous-Messages-in-the-Media-Increase-Hostility-to-Women-Evidence-From-a-Meta-Analysis-of-257-Experimental-and-Nonexperimental-Studies.pdf" target="_blank">[PDF]</a> Nater, C., Felber, L., Lüke, R., Eagly, A. H., Greitemeyer, T., **Miller, D. I.**, & Dorrough, A. R. (2026). Misogynous messages in the media increase hostility to women: Evidence from a meta-analysis of 257 experimental and nonexperimental studies. _Psychological Bulletin_, _152_(1), 1-32. [[R code/data](https://osf.io/ubk92)]
@@ -96,7 +98,9 @@ undergraduates? _Learning and Individual Differences_, _26_, 141-152.
 </a>
 <p style="font-size: 0.8em; margin-top: -16px;">☝️ Representative publication (I was the lead data analyst and R coder)</p>
 
-Taylor, J., **Miller, D. I.**, Michaelson, L., & Watson, K. (under review). Mapping the pipeline of intervention evidence in education.
+**Miller, D. I.,** Steingut, R. R., Witherspoon, E., Theobald, E. J. (under review). Classroom-based motivational and instructional interventions have limited effects on undergraduates’ domain-level motivation in STEM: A meta-analysis of 19 field studies.
+
+<a href="https://journals.sagepub.com/doi/pdf/10.3102/0013189X251364273" target="_blank">[PDF]</a> Taylor, J., **Miller, D. I.**, Michaelson, L., & Watson, K. (2026). Mapping the pipeline of intervention evidence in education. _Educational Researcher_, _55_(1), 29-35.
 * Not STEM-focused, but grouped here for its focus on intervention evidence in education.
 
 <a href="{{ site.baseurl }}/assets/Williams2022.pdf" target="_blank">[PDF]</a> Williams, R., Citkowicz, M., **Miller, D. I.**, Lindsay, J., & Walters, K. (2022). Heterogeneity in mathematics intervention effects: Evidence from a meta-analysis of 191 randomized experiments. _Journal of Research on Educational Effectiveness_, _15_(3), 584-634. [[R code/data](https://osf.io/f9gud/) and [interactive app](https://airshinyapps.shinyapps.io/math_meta_database)]
@@ -141,10 +145,7 @@ STEM achievement? _Current Directions in Psychological Science_, _22_, 367-373.
 </a>
 <p style="font-size: 0.8em; margin-top: -16px;">☝️ Representative publication (I was the lead author, <a href="{{site.baseurl}}/pubs/#WWC_supplement">see the note below</a>)</p>
 
-**Miller, D. I.** (under review). Power for moderator tests in modern meta-analyses: A simulation-based approach.
-* Developed a simulation-based approach for estimating the power of moderator tests in modern meta-analyses that use
-multiple-moderator models and include multiple effect sizes per study.
-* See page 1374 of the [_Psychological Bulletin_ article](https://psycnet.apa.org/fulltext/2025-50489-001.pdf#page=12) or Appendix E of the [preregistration](https://osf.io/8ktnj) for what this manuscript will describe and contextualize in further detail.
+Rodgers, M. A., **Miller, D. I.**, Polanin, J. R., Williams, R., & Citkowicz, M. (under review). How much does selective reporting bias matter in education meta-analyses? Evidence from a second-order meta-analysis.
 
 <a href="{{ site.baseurl }}/assets/HallMiller2024.pdf" target="_blank">[PDF]</a> Hall, J. A., & **Miller, D. I.** (2024). Meta-analysis. In H. T. Reis, T. West, & C. M. Judd (Eds.), _Handbook of Research Methods in Social and Personality Psychology_ (pp. 678-704). Cambridge University Press.
 * Target audience: Doctoral students in social and personality psychology who want to start a meta-analysis (but haven’t done one yet) or want to be an intelligent consumer of published meta-analyses.
